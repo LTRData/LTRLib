@@ -1,5 +1,7 @@
 # LTRLib
 
+Development guidance: [AGENTS.md](AGENTS.md), [ARCHITECTURE.md](ARCHITECTURE.md), [BUILD.md](BUILD.md), [CONTRIBUTING.md](CONTRIBUTING.md).
+
 Legacy .NET libraries used by tools and applications by Olof Lagerkvist, LTR Data.
 
 **The majority of this code base is very old. Many parts are around 20 years old and were originally developed in VB.NET.** Much of that code was subsequently converted to C#, while `LTRLib.Windows.Shell` still contains VB.NET source. Historical names, coding patterns and framework assumptions reflect that background. Modern target frameworks and recent compatibility fixes do not imply that every component has been redesigned.
